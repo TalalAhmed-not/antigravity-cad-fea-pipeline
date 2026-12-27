@@ -77,6 +77,20 @@ This workflow has already powered multiple aerospace, tribology, and academic st
 
 ---
 
+## How the Agent Is Conditioned (High-Level Teaser)
+
+Instead of relying on ad-hoc chat prompts, the orchestrator is trained with a **layered, private engineering rulebook** distilled from real CAD–FEA debugging sessions *(raw prompts, machine configs, and internal SOPs kept private)*:
+
+- **3-Tier Dynamic Context Loading:** Trivial commands execute immediately; single-tool tasks load only lightweight environment pointers; full multi-tool CAD–FEA–Notion runs automatically load the matching engineering SOP and domain invariants.
+- **Modular Engineering Playbooks (SOPs):** Dedicated, reusable knowledge bundles govern:
+  - *Fusion 360 → ANSYS Handoff:* unit safety, copy-before-mutate repair, sliver defeaturing, and AP214 STEP export.
+  - *UAV DFM & CAD Modeling:* printable clearances, fastener seating, and structural load-path hygiene.
+  - *Simulation Archiving & Equilibrium:* portable `.wbpj` + `metrics.json` packaging and mandatory `ΣF ≈ 0` / `ΣM ≈ 0` checks.
+  - *Automated Notion Reporting:* schema-checked updates to existing rows, standardized `1920×1080` figure indexing, and human-in-the-loop `[Y/n]` gates.
+- **Cross-Machine Portability & Safety:** Separate hardware/GPU routing profiles let the same agent workflow run consistently across workstations while keeping credentials, secrets, and `.git` repos strictly isolated from cloud storage.
+
+---
+
 ## Live Production Proof: Automated Notion Reports (Captured from NFC 27 NLG)
 
 Every screenshot below was generated and published automatically by the **Antigravity CAD → FEA → Notion** integrated CLI workflow:
