@@ -77,6 +77,35 @@ This workflow has already powered multiple aerospace, tribology, and academic st
 
 ---
 
+## Live Production Proof: Automated Notion Reports (Captured from NFC 27 NLG)
+
+Every screenshot below was generated and published automatically by the **Antigravity CAD → FEA → Notion** integrated CLI workflow:
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_01.png" alt="Live BOM and Filament Trade Study" /><br/>
+      <sub><b>Stage 5 (Notion)</b> — Auto-synced BOM &amp; embedded HTML5 Filament Trade Study infographic.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_03.png" alt="Fusion 360 CAD Build-Up" /><br/>
+      <sub><b>Stage 1 &amp; 3 (CAD Snapshots)</b> — Standardized <code>1920×1080</code> Fusion 360 build-up gallery (Stages 3–6).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_04.png" alt="ANSYS FEA Dashboard" /><br/>
+      <sub><b>Stage 2 &amp; 5 (FEA Dashboard)</b> — Multi-material sweep, TopOpt &amp; rib Safety Factor summary chart.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/notion_nlg_06.png" alt="ANSYS Deformation Contours" /><br/>
+      <sub><b>Stage 2 &amp; 3 (ANSYS Plots)</b> — Side-by-side <code>PAHT-CF</code> vs. <code>Al 7075-T6</code> deformation contours.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 5. How to Use & Adapt This Workflow
 
 1. **Pre-Flight Your CAD First:** Always run the Fusion 360 single-call audit on a duplicated export component to confirm `0.000 mm³` interference and clean AP214 STEP output before opening ANSYS.
