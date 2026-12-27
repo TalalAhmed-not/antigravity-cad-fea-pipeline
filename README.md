@@ -6,7 +6,7 @@
 ![Notion](https://img.shields.io/badge/Reporting-Notion%20MCP-111827?style=for-the-badge)
 
 <p align="center">
-  <img src="assets/pipeline_architecture.jpg" alt="Antigravity Autonomous CAD-FEA-Notion Pipeline Architecture" width="100%" />
+  <img src="assets/pipeline_architecture.png" alt="Antigravity Autonomous CAD-FEA-Notion Pipeline Architecture" width="100%" />
 </p>
 
 > **Executive Summary** — Designed, configured, and deployed an **AI-orchestrated engineering automation pipeline** connecting **Autodesk Fusion 360**, **ANSYS Workbench / Mechanical (2026 R1)**, **Google Drive**, and **Notion** through **Google Antigravity**. By codifying domain-specific engineering invariants into modular agent skills and strict safety guardrails, the pipeline compresses end-to-end CAD audit, nonlinear FEA execution, standardized `1920×1080` visual QA, and portfolio documentation from days into a repeatable, auditable workflow.
